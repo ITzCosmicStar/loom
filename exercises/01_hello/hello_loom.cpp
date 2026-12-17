@@ -4,7 +4,7 @@
 int main()
 {
 	std::string name;
-	int birthYear, age, hYear;
+	int birthYear = 0, age = 0, hYear = 0;
 	std::cout << "What is your name? ";
 	std::getline(std::cin, name);
 	std::cout << "What is your birth year? ";
